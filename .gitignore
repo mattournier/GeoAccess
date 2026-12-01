@@ -17,3 +17,6 @@ __pycache__/
 # Données volumineuses
 data/raw/
 data/processed/
+
+# Fiches personnelles de révision
+/MEMO_GIT.md
