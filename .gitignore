@@ -1,0 +1,19 @@
+# Environnement virtuel Python
+.venv/
+
+# Informations confidentielles
+.env
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Fichiers système macOS
+.DS_Store
+
+# Tests
+.pytest_cache/
+
+# Données volumineuses
+data/raw/
+data/processed/
